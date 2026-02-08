@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bkmmapdgqr8v0"]
+
+[ext_resource type="PackedScene" uid="uid://dj2deoedk8l73" path="res://Death.tscn" id="1_hbghi"]
+[ext_resource type="PackedScene" uid="uid://cp4cekvear4lo" path="res://block.tscn" id="2_hn12h"]
+[ext_resource type="PackedScene" uid="uid://ck6vqvlxt6b7c" path="res://Player.tscn" id="3_hn12h"]
+[ext_resource type="PackedScene" uid="uid://dx6n8qmu3runc" path="res://Goal.tscn" id="4_ihfcg"]
+
+[node name="Level1" type="Node2D" unique_id=2087928430]
+
+[node name="DeathBlock" parent="." unique_id=1092747873 instance=ExtResource("1_hbghi")]
+position = Vector2(97, -2)
+
+[node name="Block" parent="." unique_id=500833775 instance=ExtResource("2_hn12h")]
+position = Vector2(30, 20)
+
+[node name="Block2" parent="." unique_id=1595922904 instance=ExtResource("2_hn12h")]
+position = Vector2(225, 20)
+
+[node name="Block3" parent="." unique_id=1954453912 instance=ExtResource("2_hn12h")]
+position = Vector2(355, 21)
+
+[node name="Block4" parent="." unique_id=265776531 instance=ExtResource("2_hn12h")]
+position = Vector2(501.00003, 20)
+
+[node name="Player" parent="." unique_id=1404466077 instance=ExtResource("3_hn12h")]
+position = Vector2(22, -26)
+
+[node name="Goal" parent="." unique_id=1466860530 instance=ExtResource("4_ihfcg")]
+position = Vector2(485.00003, 0.9999962)

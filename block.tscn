@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cp4cekvear4lo"]
+
+[sub_resource type="Gradient" id="Gradient_qncar"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0xm2m"]
+gradient = SubResource("Gradient_qncar")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+
+[node name="Block" type="StaticBody2D" unique_id=500833775]
+position = Vector2(55.999985, 20)
+scale = Vector2(5.440001, 1.9199992)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=131226259]
+position = Vector2(-3.5725534e-05, 0)
+scale = Vector2(0.3159478, 0.3092448)
+texture = SubResource("GradientTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2068522985]
+shape = SubResource("RectangleShape2D_h2yge")

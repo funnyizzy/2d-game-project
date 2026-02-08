@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ck6vqvlxt6b7c"]
+
+[ext_resource type="Script" uid="uid://bas2f020jnynj" path="res://movement.gd" id="1_xhfnw"]
+
+[sub_resource type="Gradient" id="Gradient_kpjcp"]
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_kne1u"]
+gradient = SubResource("Gradient_kpjcp")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e80uo"]
+size = Vector2(20, 55)
+
+[node name="Player" type="Node2D" unique_id=1404466077]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=918650493]
+collision_layer = 3
+script = ExtResource("1_xhfnw")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1526673022]
+position = Vector2(2.9802322e-07, -17.500002)
+scale = Vector2(0.07812499, 55.000004)
+texture = SubResource("GradientTexture1D_kne1u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1679650119]
+position = Vector2(0, -17.5)
+shape = SubResource("RectangleShape2D_e80uo")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1185052757]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dx6n8qmu3runc"]
+
+[ext_resource type="Script" uid="uid://dj2oyaodi4kma" path="res://Goal.gd" id="1_py4ba"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_py4ba"]
+size = Vector2(40, 37.03704)
+
+[node name="Goal" type="Area2D" unique_id=1635633150]
+scale = Vector2(1.7599998, -2.1200001)
+collision_layer = 2
+script = ExtResource("1_py4ba")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1892028085]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(1, 1, 0.043137256, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=973616742]
+position = Vector2(19.886368, 19.811321)
+scale = Vector2(1, -1.0799999)
+shape = SubResource("RectangleShape2D_py4ba")

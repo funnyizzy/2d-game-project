@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://chqjiee1ydcsm"]
+
+[ext_resource type="Script" uid="uid://cailnlebyg715" path="res://LevelLoader.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=584335077]
+script = ExtResource("1_ig7tw")

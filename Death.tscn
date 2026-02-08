@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dj2deoedk8l73"]
+
+[ext_resource type="Script" uid="uid://bf4beu2wahfj" path="res://Death.gd" id="1_0gyil"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ivvgi"]
+size = Vector2(40, 37.03704)
+
+[node name="DeathBlock" type="Node2D" unique_id=1092747873]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=418651815]
+collision_layer = 2
+script = ExtResource("1_0gyil")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1964974114]
+position = Vector2(20, 20)
+scale = Vector2(1, -1.0799999)
+shape = SubResource("RectangleShape2D_ivvgi")
+
+[node name="ColorRect" type="ColorRect" parent="Area2D" unique_id=1648325961]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.99851686, 0.015918644, 5.7756904e-07, 1)

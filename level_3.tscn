@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dhixubs13wh0y"]
+
+[ext_resource type="PackedScene" uid="uid://cp4cekvear4lo" path="res://block.tscn" id="1_16pka"]
+[ext_resource type="PackedScene" uid="uid://ck6vqvlxt6b7c" path="res://Player.tscn" id="2_j8bo8"]
+[ext_resource type="PackedScene" uid="uid://dj2deoedk8l73" path="res://Death.tscn" id="3_1jdk1"]
+
+[node name="Level3" type="Node2D" unique_id=523879515]
+
+[node name="Block" parent="." unique_id=500833775 instance=ExtResource("1_16pka")]
+
+[node name="Player" parent="." unique_id=1404466077 instance=ExtResource("2_j8bo8")]
+position = Vector2(57, -20)
+
+[node name="Block2" parent="." unique_id=382055487 instance=ExtResource("1_16pka")]
+position = Vector2(173, -1.0000038)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="Block3" parent="." unique_id=1067524564 instance=ExtResource("1_16pka")]
+position = Vector2(293, -2.3841858e-07)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="Block4" parent="." unique_id=628701736 instance=ExtResource("1_16pka")]
+position = Vector2(375, -40.999996)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="Block5" parent="." unique_id=770060914 instance=ExtResource("1_16pka")]
+position = Vector2(376, -114)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="Block6" parent="." unique_id=1200803051 instance=ExtResource("1_16pka")]
+position = Vector2(300, -160)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="Block7" parent="." unique_id=1148259530 instance=ExtResource("1_16pka")]
+position = Vector2(177, -156.00002)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="Block8" parent="." unique_id=1798907897 instance=ExtResource("1_16pka")]
+position = Vector2(50, -160.00002)
+scale = Vector2(2.705906, 1.0742861)
+
+[node name="DeathBlock" parent="." unique_id=1092747873 instance=ExtResource("3_1jdk1")]
+position = Vector2(87, -138)
+
+[node name="DeathBlock2" parent="." unique_id=1833722895 instance=ExtResource("3_1jdk1")]
+position = Vector2(87, -138)
+
+[node name="DeathBlock3" parent="." unique_id=419983903 instance=ExtResource("3_1jdk1")]
+position = Vector2(226, -139)
