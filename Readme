@@ -1,0 +1,39 @@
+# 2D Godot Game
+
+This is a simple game I made in godot with GDscript. The player can progress through multiple levels. the player can also reset to the current level upon losing. 
+
+## Instructions for Build and Use
+
+Steps to build and/or run the software:
+
+1. Open the project in godot
+2. make sure Main.tscn is the main scene in project settings
+3. press play to run the game
+
+Instructions for using the software:
+
+1. Use the keybinds to control the player and move through the levels
+2. reach the goal to advance to the next level
+
+## Development Environment
+
+To recreate the development environment, you need the following software and/or libraries with the specified versions:
+
+* Godot engine
+* Windows 10/11
+* Gdscript
+
+## Useful Websites to Learn More
+
+I found these websites useful in developing this software:
+
+* [Godot Documentation](https://docs.godotengine.org/en/stable/)
+* https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html
+
+## Future Work
+
+The following items I plan to fix, improve, and/or add to this project in the future:
+
+* [ ] Add real checkpoints
+* [ ] add an actual player sprite
+* [ ] add sound effects
